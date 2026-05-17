@@ -29,7 +29,7 @@ I currently work in data management and BI, with experience in data visualizatio
 
 A data-driven analysis of goalkeeper candidates for Boca Juniors using performance metrics from Argentina and Brazil.
 
-The project explores whether there are external goalkeeper options that clearly outperform Boca's current alternatives, using a custom score designed to compare shot-stopping, distribution, aerial presence and sample reliability.
+The project builds a custom goalkeeper score and finds that, under the selected metrics, no external candidate appears to be a clearly better option than Leandro Brey.
 
 [View repository](https://github.com/LBilbao87/boca-goalkeeper-score)
 
