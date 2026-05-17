@@ -31,7 +31,7 @@ A data-driven analysis of goalkeeper candidates for Boca Juniors using performan
 
 The project explores whether there are external goalkeeper options that clearly outperform Boca's current alternatives, using a custom score designed to compare shot-stopping, distribution, aerial presence and sample reliability.
 
-Repository coming soon.
+[View repository](https://github.com/LBilbao87/boca-goalkeeper-score)
 
 ## Current focus
 
